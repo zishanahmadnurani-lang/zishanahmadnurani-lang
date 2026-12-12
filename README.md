@@ -1,8 +1,7 @@
-# 💫 Hi 👋, I'm Imran Alam
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
-
-Email Me 👉 ✉️ **alamimran613@live.com** For Collaboration/Project or Anything Else. 😊😊
-
+# 💫 Hi 👋, I'm zishan ahmad nurani
+🚀 Aspiring Software Developer | B.Tech Student | Tech Enthusiast
+Welcome to my GitHub profile! I'm a passionate learner exploring the world of programming, software development, and emerging technologies
+Email Me 👉 ✉️ **zishanahmadnurani@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 - 🔭 **I’m currently working on:** smart mandi and amazon clone
 - 🌱 **I’m currently learning:** HTML, CSS, javascript.
 - 👯 **I’m looking to collaborate on:** on hackthon, or open-source repo where you want co-builders or contributes.
