@@ -1,5 +1,15 @@
-# 💫 About Me:
-1. i am currently work on smart mandi and amazon clone<br><br>2. i am looking to collaborate on hackthon, or open-source repo where you want co-builders or contributes.<br><br>3. i am currently learning HTML, CSS, javascript.<br><br>4. Fun fact, i solve cube while coading. 
+# 💫 Hi 👋, I'm Imran Alam
+**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+
+Email Me 👉 ✉️ **alamimran613@live.com** For Collaboration/Project or Anything Else. 😊😊
+
+- 🔭 **I’m currently working on:** smart mandi and amazon clone
+- 🌱 **I’m currently learning:** HTML, CSS, javascript.
+- 👯 **I’m looking to collaborate on:** on hackthon, or open-source repo where you want co-builders or contributes.
+- 📫 **How to reach me:** zishanahmadnurani@gmail.com
+- 😄 **Pronouns:** zishan ahmad
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me and i solve cube while coading.
+
 
 
 ## 🌐 Socials:
